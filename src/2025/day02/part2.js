@@ -14,7 +14,7 @@ export const invalidIDsInRange = ([min, max]) =>
       return any(
         pipe(
           //
-          (sl) => repeat(s.slice(0, sl))(Math.max(2, Math.ceil(s.length / sl))),
+          (sl) => repeat(s.slice(0, sl))(Math.max(2, s.length / sl)),
           join(''),
           equals(s)
         ),
