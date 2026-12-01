@@ -3,27 +3,24 @@
   "version": "1.0.0",
   "description": "",
   "type": "module",
-  "main": "inputs.js",
-  "scripts": {
-    "run": "node src/2025/day12/part1",
-    "watch": "node --watch --test src/2025/day12/part1.js",
-    "test": "node --test src/2025/day12/part1.test.js",
-    "test:watch": "node --watch --test src/2025/day12/part1.test.js"
+  "engines": {
+    "node": ">=24"
   },
-  "watch": {
-    "test": {
-      "patterns": [
-        "*.js",
-        "*.txt"
-      ],
-      "clearBuffer": true,
-      "inherit": true
-    }
+  "scripts": {
+    "new": "node scripts/new-day.js",
+    "run": "node src/2026/day01/part1.js",
+    "watch": "node --watch src/2026/day01/part1.js",
+    "test": "node --test src/2026/day01/*.test.js",
+    "test:watch": "node --watch --test src/2026/day01/*.test.js",
+    "test:all": "node --test \"src/**/*.test.js\"",
+    "format": "prettier --write ."
   },
   "author": "Philihp Busby <philihp@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "prettier": "3.1.0",
-    "ramda": "0.29.1"
+    "ramda": "0.32.0"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
   }
 }

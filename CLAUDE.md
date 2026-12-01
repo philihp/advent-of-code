@@ -14,6 +14,7 @@ src/<year>/day<NN>/
   input2.txt      (real puzzle input)
 ```
 
+- New days are scaffolded from `template/` with `npm run new -- <year> <day>` (defaults to today). It never overwrites existing files.
 - Day directories are zero-padded: `day01`, `day02`, ..., `day12`.
 - Each `partN.js` is a self-contained runnable script. There is no shared library — small helpers are redefined per-file.
 - Input file paths are hardcoded as string literals at the end of the pipe, e.g. `'src/2025/day05/input2.txt'`.
