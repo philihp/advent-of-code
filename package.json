@@ -6,15 +6,6 @@
   "engines": {
     "node": ">=24"
   },
-  "scripts": {
-    "new": "node scripts/new-day.js",
-    "run": "node src/2026/day01/part1.js",
-    "watch": "node --watch src/2026/day01/part1.js",
-    "test": "node --test src/2026/day01/*.test.js",
-    "test:watch": "node --watch --test src/2026/day01/*.test.js",
-    "test:all": "node --test \"src/2026/**/*.test.js\"",
-    "format": "prettier --write ."
-  },
   "author": "Philihp Busby <philihp@gmail.com>",
   "license": "MIT",
   "dependencies": {
@@ -22,5 +13,11 @@
   },
   "devDependencies": {
     "prettier": "3.10.1"
+  },
+  "scripts": {
+    "run": "node scripts/latest.js run",
+    "test": "node scripts/latest.js test",
+    "test:watch": "node scripts/latest.js test:watch",
+    "format": "prettier --write ."
   }
 }

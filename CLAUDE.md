@@ -14,7 +14,9 @@ src/<year>/day<NN>/
   input2.txt      (real puzzle input)
 ```
 
-- New days are scaffolded from `template/` with `npm run new -- <year> <day>` (defaults to today). It never overwrites existing files.
+- From 2026 on, days live at the top level (`2026/day01/`) as a single `solution.js` exporting `part1` and `part2`, each a pure `input text -> number` function (usually a bare `pipe(...)`), plus `solution.test.js` and `input1.txt`/`input2.txt`.
+- `scripts/latest.js` drives `npm run run`, `npm test` and `npm run test:watch` against the newest `<year>/dayNN`. It runs `part2` if exported, else `part1`, on each non-empty input file. Don't add `readData`/`console.log` to `solution.js`.
+- `src/` holds past years and is frozen: not formatted or tested.
 - Day directories are zero-padded: `day01`, `day02`, ..., `day12`.
 - Each `partN.js` is a self-contained runnable script. There is no shared library — small helpers are redefined per-file.
 - Input file paths are hardcoded as string literals at the end of the pipe, e.g. `'src/2025/day05/input2.txt'`.
