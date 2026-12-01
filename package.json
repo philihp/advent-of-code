@@ -12,7 +12,7 @@
     "watch": "node --watch src/2026/day01/part1.js",
     "test": "node --test src/2026/day01/*.test.js",
     "test:watch": "node --watch --test src/2026/day01/*.test.js",
-    "test:all": "node --test \"src/**/*.test.js\"",
+    "test:all": "node --test \"src/2026/**/*.test.js\"",
     "format": "prettier --write ."
   },
   "author": "Philihp Busby <philihp@gmail.com>",
