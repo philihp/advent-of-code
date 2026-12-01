@@ -1,0 +1,4 @@
+{
+  "recommendations": ["esbenp.prettier-vscode", "connor4312.nodejs-testing"],
+  "unwantedRecommendations": ["github.copilot", "github.copilot-chat", "anthropic.claude-code"]
+}
